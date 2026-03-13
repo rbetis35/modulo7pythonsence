@@ -39,4 +39,7 @@ El proyecto incluye un análisis profundo mediante las siguientes técnicas:
 ## ⚙️ Instrucciones de Ejecución
 1. Asegúrate de tener instalado el entorno de Python y las librerías necesarias:
    ```bash
+
    py -m pip install pandas seaborn matplotlib
+2. Abre el archivo Proyecto_Modulo_7.ipynb en VS Code.
+3. Ejecuta todas las celdas. El script creará automáticamente el archivo ecommerce.db.
